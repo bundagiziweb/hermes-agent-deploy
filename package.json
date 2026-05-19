@@ -1,0 +1,50 @@
+{
+  "name": "hermes-agent-deploy",
+  "version": "1.0.0",
+  "description": "Production deployment toolkit for AI agents — PM2, systemd, health checks, Telegram alerts. Zero dependencies.",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "hermes-deploy": "cli/index.js"
+  },
+  "exports": {
+    ".": "./src/index.js",
+    "./pm2": "./src/pm2.js",
+    "./systemd": "./src/systemd.js",
+    "./health": "./src/health.js",
+    "./alert": "./src/alert.js",
+    "./env": "./src/env.js",
+    "./logs": "./src/logs.js"
+  },
+  "scripts": {
+    "test": "node --test src/__tests__/*.test.js",
+    "lint": "node --check src/**/*.js cli/**/*.js"
+  },
+  "keywords": [
+    "ai-agent",
+    "deploy",
+    "pm2",
+    "systemd",
+    "monitoring",
+    "health-check",
+    "production",
+    "telegram",
+    "vps",
+    "devops",
+    "cli",
+    "bot-deploy",
+    "process-manager"
+  ],
+  "author": "Hijrah Assalam",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "files": [
+    "src/",
+    "cli/",
+    "templates/",
+    "README.md",
+    "LICENSE"
+  ]
+}
